@@ -4203,7 +4203,7 @@
       ],
       "createdAt": "2026-10-27T19:17:02.940Z",
       "updatedAt": "2026-10-27T19:17:02.940Z",
-      "lastAccessedAt": "2026-12-08T19:04:12.930Z",
+      "lastAccessedAt": "2026-12-09T11:36:47.184Z",
       "revision": 1,
       "contentHash": "0e8ad35ca6a0af88ad620c3adc0b9c3aaf24ae28d581ae832377aefef37b3552",
       "sizeBytes": 7510,
@@ -9295,7 +9295,7 @@
       ],
       "createdAt": "2026-11-19T15:46:42.746Z",
       "updatedAt": "2026-11-19T15:46:42.746Z",
-      "lastAccessedAt": "2026-11-27T17:06:08.006Z",
+      "lastAccessedAt": "2026-12-09T11:36:47.184Z",
       "revision": 1,
       "contentHash": "54536d641d55b27f7b6741493f6a4bd9123841cbd21096dda78a748c374a2dd6",
       "sizeBytes": 4465,
@@ -12898,7 +12898,7 @@
       ],
       "createdAt": "2026-12-09T09:46:12.388Z",
       "updatedAt": "2026-12-09T09:46:12.388Z",
-      "lastAccessedAt": "2026-12-09T11:03:50.499Z",
+      "lastAccessedAt": "2026-12-09T11:36:47.184Z",
       "revision": 1,
       "contentHash": "0d32325c6e91bf9cc0bce0a954c9a664440eb299c1e2f898ecfd32de328d41d8",
       "sizeBytes": 6468,
@@ -12961,10 +12961,35 @@
       ],
       "createdAt": "2026-12-09T11:04:02.902Z",
       "updatedAt": "2026-12-09T11:04:02.902Z",
-      "lastAccessedAt": "2026-12-09T11:04:02.902Z",
+      "lastAccessedAt": "2026-12-09T11:36:47.184Z",
       "revision": 1,
       "contentHash": "b608f3cc75030ce4f69255abfe5ea2d722d11ffb39e52e06126bf49fec05d0e6",
       "sizeBytes": 3230,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cf7ed1dd-95d1-4a65-9a13-ee6103792969",
+      "title": "字幕术语反序机械修复（2026-12-09）：293 条词典修 1146 处、反序率 31.9%→0.6%，及与 2026-10-28「翻转失败」的分歧解释",
+      "description": "11 讲中英双语 SRT 的术语体例 `English（中文）` 反序问题：统计口径、从正确样例反查 293 条术语词典的机械修复三步法、实测数字（2443/1146→3568/21）、GLM 模型偏好根因，以及为何这次机械翻转可行而 b9d446e6 记录的三轮自动翻转破坏了语义。",
+      "status": "active",
+      "filename": "2026-12-09-293-1146-31-9-0-6-2026-10-28-cf7ed1dd.md",
+      "relativePath": "documents/active/2026-12-09-293-1146-31-9-0-6-2026-10-28-cf7ed1dd.md",
+      "sourcePaths": [
+        ".dsh/.learn/run/se-cli/check_order.py",
+        ".dsh/.learn/run/se-cli/fix_order.py",
+        ".dsh/.learn/run/se-cli/fix_fmt.py",
+        ".dsh/.learn/run/se-cli/fix_order2.py",
+        ".dsh/.learn/run/se-cli/par_translate.py"
+      ],
+      "sessionIds": [
+        "597e0a19-b1c9-4bff-b653-e2fde6c1ebe8"
+      ],
+      "createdAt": "2026-12-09T11:37:16.129Z",
+      "updatedAt": "2026-12-09T11:37:16.129Z",
+      "lastAccessedAt": "2026-12-09T11:37:16.129Z",
+      "revision": 1,
+      "contentHash": "2508bca9c028f74ec0eecc748ef77cfc7b65744d8947ef22b456730c37a27ace",
+      "sizeBytes": 5146,
       "memoryBodyIds": []
     }
   ]

@@ -456,6 +456,18 @@
         "label": "TianQue",
         "at": "2026-11-28T18:26:45.542Z"
       }
+    },
+    {
+      "content": "用户很向往 DeepSeek，并明确表示希望把这份向往作为长期激励自己努力的动力。",
+      "target": "user",
+      "importance": "normal",
+      "created_at": "2026-12-08T19:30:53.678Z",
+      "updated_at": "2026-12-08T19:30:53.678Z",
+      "origin": {
+        "machine": "12436911-9001-44ad-a259-047c9ba7c8eb",
+        "label": "TianQue",
+        "at": "2026-12-08T19:30:53.678Z"
+      }
     }
   ]
 }

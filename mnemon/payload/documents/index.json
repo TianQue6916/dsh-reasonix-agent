@@ -7874,7 +7874,7 @@
       ],
       "createdAt": "2026-11-13T11:09:41.269Z",
       "updatedAt": "2026-11-13T11:09:41.269Z",
-      "lastAccessedAt": "2026-11-13T16:15:19.965Z",
+      "lastAccessedAt": "2026-12-10T18:23:27.395Z",
       "revision": 1,
       "contentHash": "1c376c36927d1f3ff33528c9437d6769c5108463d15c4214374f4c4982e1ac4d",
       "sizeBytes": 5826,
@@ -10674,7 +10674,7 @@
       ],
       "createdAt": "2026-11-23T17:36:21.357Z",
       "updatedAt": "2026-11-23T17:36:21.357Z",
-      "lastAccessedAt": "2026-11-23T17:36:21.357Z",
+      "lastAccessedAt": "2026-12-10T18:23:27.395Z",
       "revision": 1,
       "contentHash": "242c84fc2ac3c8149f4e8b40f0fdbc1261410112f7218ffe6eb7ad9922c2e066",
       "sizeBytes": 4658,
@@ -11816,7 +11816,7 @@
       ],
       "createdAt": "2026-12-03T14:27:38.670Z",
       "updatedAt": "2026-12-03T14:27:38.670Z",
-      "lastAccessedAt": "2026-12-03T14:52:59.673Z",
+      "lastAccessedAt": "2026-12-10T18:23:27.395Z",
       "revision": 1,
       "contentHash": "e44c8531dacb2b3453de7ce9f1054c537d8b4dc9412f8495359f221765a67cfb",
       "sizeBytes": 5248,
@@ -11882,7 +11882,7 @@
       ],
       "createdAt": "2026-12-03T14:53:23.975Z",
       "updatedAt": "2026-12-03T14:53:23.975Z",
-      "lastAccessedAt": "2026-12-03T14:53:23.975Z",
+      "lastAccessedAt": "2026-12-10T18:23:27.395Z",
       "revision": 1,
       "contentHash": "6f0b7e746dd8d9b7531d75f07fe6b43c0a1216278dc405c6b881d694b9d98672",
       "sizeBytes": 5744,
@@ -13220,6 +13220,28 @@
       "revision": 1,
       "contentHash": "52f8e7673b3e073e53bedec89dc3b72a71a2765ae1e509eafbd1afae3f374894",
       "sizeBytes": 4958,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8af0ac4b-59d9-4392-8b3e-a9811231eb55",
+      "title": "DevSidecar GitHub 优选失效的根因（excludeIpList 劫持）与双机修复流程（2026-12-11 实测）",
+      "description": "2026-12-11 双机实测：GitHub 卡顿的根因是 config.json 的 proxy.excludeIpList 把 github 域名整段踢出代理管线，导致 preSetIpList/speedTest 根本没有生效机会；含 Windows 与 Linux 的改法、IP 吞吐测试判据（size_download 而非 http_code）、两台机器 IP 表不可互抄、Windows explorer-shell 启动与 Linux Wayland+Xwayland 启动的真实命令，以及 gsettings=manual 无 autostart 的断网风险。修正 2567d829 的旧结论。",
+      "status": "active",
+      "filename": "devsidecar-github-excludeiplist-2026-12-11-8af0ac4b.md",
+      "relativePath": "documents/active/devsidecar-github-excludeiplist-2026-12-11-8af0ac4b.md",
+      "sourcePaths": [
+        ".dsh/memory/global/dev-sidecar-github-优选失效-20261211.md",
+        ".dev-sidecar/config.json"
+      ],
+      "sessionIds": [
+        "29779f07-f928-4d2f-96fa-92f959b35a1d"
+      ],
+      "createdAt": "2026-12-10T18:23:57.906Z",
+      "updatedAt": "2026-12-10T18:23:57.906Z",
+      "lastAccessedAt": "2026-12-10T18:23:57.906Z",
+      "revision": 1,
+      "contentHash": "65b8669dc98664ea973143318fd6f40559a40b94d9b413f8ad8c70de1e118ae8",
+      "sizeBytes": 5921,
       "memoryBodyIds": []
     }
   ]

@@ -9675,7 +9675,7 @@
       ],
       "createdAt": "2026-11-21T19:30:34.147Z",
       "updatedAt": "2026-11-21T19:30:34.147Z",
-      "lastAccessedAt": "2026-11-29T15:38:35.470Z",
+      "lastAccessedAt": "2026-12-10T11:35:08.057Z",
       "revision": 1,
       "contentHash": "8b771e5d1efea66cba38b1caac41d197ecdc8c26015abcc21fc4de7fa153172c",
       "sizeBytes": 5705,
@@ -11039,7 +11039,7 @@
       ],
       "createdAt": "2026-11-27T18:53:06.839Z",
       "updatedAt": "2026-11-27T18:53:06.839Z",
-      "lastAccessedAt": "2026-12-05T14:04:58.116Z",
+      "lastAccessedAt": "2026-12-10T11:35:08.057Z",
       "revision": 1,
       "contentHash": "04cc2b3b8d657dfdd641ec97471c5c1fdc98a0639cf78bad0b13ca2444a379a5",
       "sizeBytes": 7126,
@@ -11905,7 +11905,7 @@
       ],
       "createdAt": "2026-12-03T15:15:45.231Z",
       "updatedAt": "2026-12-03T15:15:45.231Z",
-      "lastAccessedAt": "2026-12-07T13:36:08.398Z",
+      "lastAccessedAt": "2026-12-10T11:35:08.057Z",
       "revision": 1,
       "contentHash": "97a203545672432e5ef97958e42d26b41d248fd2cb422f385d6e2e8f5d3b514b",
       "sizeBytes": 6382,
@@ -13193,10 +13193,33 @@
       ],
       "createdAt": "2026-12-10T02:05:06.097Z",
       "updatedAt": "2026-12-10T02:05:06.097Z",
-      "lastAccessedAt": "2026-12-10T02:05:06.097Z",
+      "lastAccessedAt": "2026-12-10T11:35:08.057Z",
       "revision": 1,
       "contentHash": "077d043773620868c4beb9b449e20e6ab0007e79f5d2b9a55bccf23fe9f51347",
       "sizeBytes": 4383,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0de73daf-7fae-4f12-90af-8d66ef2f87ef",
+      "title": "18.100B 译者注：字数达标 ≠ 可读 —— 「一行一件事」判据与 notes-guide §3.16（2026-12-10）",
+      "description": "18.100B 译者注批次的关键判据教训：字数达标但段内无结构导致不可读，修法「一行一件事」及 notes-guide §3.16 的六条机械指标、L13 改前改后实测、同轮修掉的两处原文错误与四端 md5/commit 指纹、两条 git/写盘环境教训。",
+      "status": "active",
+      "filename": "18-100b-notes-guide-3-16-2026-12-10-0de73daf.md",
+      "relativePath": "documents/active/18-100b-notes-guide-3-16-2026-12-10-0de73daf.md",
+      "sourcePaths": [
+        "ai-skills/learn-translate/SKILL.md",
+        "ai-skills/learn-translate/references/notes-guide.md",
+        "ai-skills/learn-translate/references/changelog.md"
+      ],
+      "sessionIds": [
+        "0623d4a0-63e9-43dc-ad6c-fe72bf89befd"
+      ],
+      "createdAt": "2026-12-10T11:35:22.720Z",
+      "updatedAt": "2026-12-10T11:35:22.720Z",
+      "lastAccessedAt": "2026-12-10T11:35:22.720Z",
+      "revision": 1,
+      "contentHash": "52f8e7673b3e073e53bedec89dc3b72a71a2765ae1e509eafbd1afae3f374894",
+      "sizeBytes": 4958,
       "memoryBodyIds": []
     }
   ]

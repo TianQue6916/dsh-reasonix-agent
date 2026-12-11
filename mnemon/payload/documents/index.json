@@ -1462,7 +1462,7 @@
       ],
       "createdAt": "2026-10-04T16:48:27.377Z",
       "updatedAt": "2026-10-04T16:48:27.377Z",
-      "lastAccessedAt": "2026-11-11T10:58:59.999Z",
+      "lastAccessedAt": "2026-12-11T09:43:57.892Z",
       "revision": 1,
       "contentHash": "b4a2fde3945feb8075a924f5c36814458142405b7be3d26cedb743b4e43dfc4d",
       "sizeBytes": 6518,
@@ -7259,7 +7259,7 @@
       ],
       "createdAt": "2026-11-11T09:35:54.776Z",
       "updatedAt": "2026-11-11T09:35:54.776Z",
-      "lastAccessedAt": "2026-11-13T14:42:08.999Z",
+      "lastAccessedAt": "2026-12-11T09:43:57.892Z",
       "revision": 1,
       "contentHash": "81a113ac0d333ae4c59b9799e752742721fab64b4b4bfe120391fca30d149d48",
       "sizeBytes": 6397,
@@ -7322,7 +7322,7 @@
       ],
       "createdAt": "2026-11-11T10:37:36.221Z",
       "updatedAt": "2026-11-11T10:37:36.221Z",
-      "lastAccessedAt": "2026-11-13T14:42:08.999Z",
+      "lastAccessedAt": "2026-12-11T09:43:57.892Z",
       "revision": 1,
       "contentHash": "f6ebc5cac891d3f29be7f214b0c85401541d7317cbb452b0aa0c08bc039f663f",
       "sizeBytes": 4572,
@@ -11655,7 +11655,7 @@
       ],
       "createdAt": "2026-12-03T13:19:37.381Z",
       "updatedAt": "2026-12-03T13:19:37.381Z",
-      "lastAccessedAt": "2026-12-03T13:19:37.381Z",
+      "lastAccessedAt": "2026-12-11T09:43:57.892Z",
       "revision": 1,
       "contentHash": "ece4eecad1306131a8f65d08a458d316290a415a16addf5de14e5f31e928acde",
       "sizeBytes": 10086,
@@ -13242,6 +13242,28 @@
       "revision": 1,
       "contentHash": "65b8669dc98664ea973143318fd6f40559a40b94d9b413f8ad8c70de1e118ae8",
       "sizeBytes": 5921,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2706f012-20a2-4c06-b28e-37668cedaa39",
+      "title": "本机（win-jiuquan）全机驱动体检结论：只该装 WU 两条 Intel 驱动 + 欠一次重启（2026-12-11）",
+      "description": "2026-12-11 对 Windows 本机的驱动版本体检：实测 PnP/已装厂商工具/WU 未装队列/pnputil 包三方对齐，结论是仅 Wi-Fi 23.170.0.1→24.40.0.4 与 BT 24.10.0.4→24.80.0.2 该装（走 WU 通道），NVIDIA 621.14 与 Realtek 2.5GbE 明确不动；附 NVIDIA 32.0.16.x→6xx 版本映射纠正、ToDesk Virtual Audio CM_PROB_FAILED_START 与 WUDFRd 219 的归因、组策略关闭自动更新这一前提（NoAutoUpdate=1/AUOptions=1，解释了驱动停滞在 OEM 出厂版），以及 KB5143579 仍 RebootRequired。",
+      "status": "active",
+      "filename": "win-jiuquan-wu-intel-2026-12-11-2706f012.md",
+      "relativePath": "documents/active/win-jiuquan-wu-intel-2026-12-11-2706f012.md",
+      "sourcePaths": [
+        ".dsh/plans/session-692a7631-df15-4595-9d29-28fc70028766.md",
+        "AppData/Local/Temp/pnputil-drivers.csv"
+      ],
+      "sessionIds": [
+        "18c3d405-7967-4681-bc69-500d34cbe983"
+      ],
+      "createdAt": "2026-12-11T09:44:30.579Z",
+      "updatedAt": "2026-12-11T09:44:30.579Z",
+      "lastAccessedAt": "2026-12-11T09:44:30.579Z",
+      "revision": 1,
+      "contentHash": "f62efd927f38f9d70d834bc9a04e0ddede4c13ffa5473ee61054479c654bfc52",
+      "sizeBytes": 6881,
       "memoryBodyIds": []
     }
   ]

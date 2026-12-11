@@ -10993,7 +10993,7 @@
       ],
       "createdAt": "2026-11-27T18:05:08.022Z",
       "updatedAt": "2026-11-27T18:05:08.022Z",
-      "lastAccessedAt": "2026-12-08T11:40:27.665Z",
+      "lastAccessedAt": "2026-12-11T19:34:32.128Z",
       "revision": 1,
       "contentHash": "06ab346b843e9c98173214e1136a507308f228cedc95c24b4080f034a42affbc",
       "sizeBytes": 5886,
@@ -11060,7 +11060,7 @@
       ],
       "createdAt": "2026-11-28T10:17:41.232Z",
       "updatedAt": "2026-11-28T10:17:41.232Z",
-      "lastAccessedAt": "2026-11-29T19:22:22.946Z",
+      "lastAccessedAt": "2026-12-11T19:34:32.128Z",
       "revision": 1,
       "contentHash": "805022ca88e8c45a1c146db1ac3d881b7d3ad885d4dfd35c18d0dcab6d1f05d5",
       "sizeBytes": 8455,
@@ -11469,7 +11469,7 @@
       ],
       "createdAt": "2026-11-29T18:32:51.650Z",
       "updatedAt": "2026-11-29T18:32:51.650Z",
-      "lastAccessedAt": "2026-12-07T17:00:11.574Z",
+      "lastAccessedAt": "2026-12-11T19:34:32.128Z",
       "revision": 1,
       "contentHash": "e776bc06a5b03558977a2ba0781a4e821e1515802f2ff243e8665b91eafbeb73",
       "sizeBytes": 8877,
@@ -12473,7 +12473,7 @@
       ],
       "createdAt": "2026-12-07T13:36:43.536Z",
       "updatedAt": "2026-12-07T13:36:43.536Z",
-      "lastAccessedAt": "2026-12-09T22:44:00.118Z",
+      "lastAccessedAt": "2026-12-11T19:34:32.128Z",
       "revision": 1,
       "contentHash": "106275379c33dff93dfd5793671d52527dc5f19a7a9f5b6daf7eb5df01cb4c97",
       "sizeBytes": 7804,
@@ -13286,6 +13286,29 @@
       "revision": 1,
       "contentHash": "f7e92688457535aa4e0acc73185fa97bc055235275291e874e45edd2dc1220fd",
       "sizeBytes": 6979,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cb09ef9f-e03f-4f7d-8154-777b6389b95c",
+      "title": "讲义注 × 教材注关联度调研：结构错配、三处重复与缺失的互指判据（18.100B L13 / TBB §13.5，2026-12-12）",
+      "description": "用户质疑 L13 讲义的注「与教材关联度不高」，实测给出的结论：教材注密度反高于讲义（43 条 38 228 CJK vs 13 条 7 782），重复点三处（inf/min、CSAPP 浮点 epsilon、术语裁决），根因是 Colding 视频与 TBB 正文的结构错配（基础性质在视频正文、教材在习题；教材正文留给 dense/nowhere dense 与三个空间例子），技能 notes-guide.md 缺「先读教材同段落注」条款；含三条修复路径与推荐 A。",
+      "status": "active",
+      "filename": "18-100b-l13-tbb-13-5-2026-12-12-cb09ef9f.md",
+      "relativePath": "documents/active/18-100b-l13-tbb-13-5-2026-12-12-cb09ef9f.md",
+      "sourcePaths": [
+        "L13.md",
+        "TBB-AllChapters-Portrait_part012_p551-600.md",
+        "ai-skills/learn-translate/references/notes-guide.md"
+      ],
+      "sessionIds": [
+        "e78e4b35-37cb-4884-976f-00a3f456534e"
+      ],
+      "createdAt": "2026-12-11T19:34:51.679Z",
+      "updatedAt": "2026-12-11T19:34:51.679Z",
+      "lastAccessedAt": "2026-12-11T19:34:51.679Z",
+      "revision": 1,
+      "contentHash": "ef67c82a5394dc83605693e64f7ec964bd42a577fa7f526170c215b47aa75cef",
+      "sizeBytes": 5999,
       "memoryBodyIds": []
     }
   ]

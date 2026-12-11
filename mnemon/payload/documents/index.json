@@ -691,7 +691,7 @@
       ],
       "createdAt": "2026-10-01T14:57:48.415Z",
       "updatedAt": "2026-10-01T14:57:48.415Z",
-      "lastAccessedAt": "2026-12-08T14:51:58.418Z",
+      "lastAccessedAt": "2026-12-11T16:17:33.316Z",
       "revision": 1,
       "contentHash": "1ff8da4afbb3e595572b240bc68a55f55d403a5d39419239acf75d353b6794dd",
       "sizeBytes": 7255,
@@ -3863,7 +3863,7 @@
       ],
       "createdAt": "2026-10-25T19:44:29.737Z",
       "updatedAt": "2026-10-25T19:44:29.737Z",
-      "lastAccessedAt": "2026-11-23T17:35:57.630Z",
+      "lastAccessedAt": "2026-12-11T16:17:33.316Z",
       "revision": 1,
       "contentHash": "fcec48427535a4ff62d017d2e9a4eb9f3ba0c0604979dfc5a71ed3bc104049ad",
       "sizeBytes": 5370,
@@ -7874,7 +7874,7 @@
       ],
       "createdAt": "2026-11-13T11:09:41.269Z",
       "updatedAt": "2026-11-13T11:09:41.269Z",
-      "lastAccessedAt": "2026-12-10T18:23:27.395Z",
+      "lastAccessedAt": "2026-12-11T16:17:33.316Z",
       "revision": 1,
       "contentHash": "1c376c36927d1f3ff33528c9437d6769c5108463d15c4214374f4c4982e1ac4d",
       "sizeBytes": 5826,
@@ -7897,7 +7897,7 @@
       ],
       "createdAt": "2026-11-13T16:15:53.485Z",
       "updatedAt": "2026-11-13T16:15:53.485Z",
-      "lastAccessedAt": "2026-11-14T12:14:36.467Z",
+      "lastAccessedAt": "2026-12-11T16:17:33.316Z",
       "revision": 1,
       "contentHash": "b60ae52ecd180493ab96ed7881cc3701d13e8da3a3c5b91e41305a77b57a6d8f",
       "sizeBytes": 9073,
@@ -13264,6 +13264,28 @@
       "revision": 1,
       "contentHash": "f62efd927f38f9d70d834bc9a04e0ddede4c13ffa5473ee61054479c654bfc52",
       "sizeBytes": 6881,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d46d00f2-fd06-4e66-86f2-d571815bf548",
+      "title": "Steam 掉登录 / KARDS「没有 Steam 凭证」：DevSidecar SNI 伪装规则破坏 CM 连接的定位与修法（2026-12-12）",
+      "description": "2026-12-12 实测：Steam 全部 CM 连接 timeout 在 127.0.0.1:31181，根因是 DevSidecar config 里 `*.steamserver.net` 的拦截规则把 TLS SNI 改写成 www.baidu.com → Steam 判定掉线 → Logged Off → token 耗尽 → 下游 KARDS 报「没有 steam 凭证」。含证据链（connection_log.txt 里括号中的代理地址是关键指纹）、删 intercepts + 加 proxy.excludeIpList + 必须完全重启客户端的修法、'ProxyEnable 被写回 1' 这一未定性观测，以及 IWR 继承会话代理环境变量导致的误判陷阱。",
+      "status": "active",
+      "filename": "steam-kards-steam-devsidecar-sni-cm-2026-12-12-d46d00f2.md",
+      "relativePath": "documents/active/steam-kards-steam-devsidecar-sni-cm-2026-12-12-d46d00f2.md",
+      "sourcePaths": [
+        ".dev-sidecar/config.json",
+        "AppData/Roaming/io.github.clash-verge-rev.clash-verge-rev/verge.yaml"
+      ],
+      "sessionIds": [
+        "b1f5f06b-b356-497e-9a0e-96462ce87924"
+      ],
+      "createdAt": "2026-12-11T16:18:06.446Z",
+      "updatedAt": "2026-12-11T16:18:06.446Z",
+      "lastAccessedAt": "2026-12-11T16:18:06.446Z",
+      "revision": 1,
+      "contentHash": "f7e92688457535aa4e0acc73185fa97bc055235275291e874e45edd2dc1220fd",
+      "sizeBytes": 6979,
       "memoryBodyIds": []
     }
   ]

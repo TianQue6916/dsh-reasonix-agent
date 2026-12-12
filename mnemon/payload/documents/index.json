@@ -11395,7 +11395,7 @@
       ],
       "createdAt": "2026-11-29T16:53:39.765Z",
       "updatedAt": "2026-11-29T16:53:39.765Z",
-      "lastAccessedAt": "2026-12-10T01:25:46.349Z",
+      "lastAccessedAt": "2026-12-12T11:55:12.791Z",
       "revision": 1,
       "contentHash": "b5d66ca8a731297da0099e26510e79fe4789efbc4079237f9f105ca73c460a41",
       "sizeBytes": 5178,
@@ -11469,7 +11469,7 @@
       ],
       "createdAt": "2026-11-29T18:32:51.650Z",
       "updatedAt": "2026-11-29T18:32:51.650Z",
-      "lastAccessedAt": "2026-12-11T19:34:32.128Z",
+      "lastAccessedAt": "2026-12-12T11:55:12.791Z",
       "revision": 1,
       "contentHash": "e776bc06a5b03558977a2ba0781a4e821e1515802f2ff243e8665b91eafbeb73",
       "sizeBytes": 8877,
@@ -11491,7 +11491,7 @@
       ],
       "createdAt": "2026-11-29T19:20:13.690Z",
       "updatedAt": "2026-11-29T19:20:13.690Z",
-      "lastAccessedAt": "2026-12-03T15:15:19.969Z",
+      "lastAccessedAt": "2026-12-12T11:55:12.791Z",
       "revision": 1,
       "contentHash": "acc999e96140de68332e2429b85c46facdc19ed9a0c71a6c872fb9d537717576",
       "sizeBytes": 6533,
@@ -12427,7 +12427,7 @@
       ],
       "createdAt": "2026-12-07T12:24:06.452Z",
       "updatedAt": "2026-12-07T12:24:06.452Z",
-      "lastAccessedAt": "2026-12-07T18:56:43.082Z",
+      "lastAccessedAt": "2026-12-12T11:55:12.791Z",
       "revision": 1,
       "contentHash": "aa9e2522f9cc80af0b0d91d878f8945457fe8cc0108f6bc1e18b7962bf4f9fdf",
       "sizeBytes": 6806,
@@ -13330,6 +13330,29 @@
       "revision": 1,
       "contentHash": "8826e9fc55ec11bc2b35bae312fc500b5d030c963038c0e454dfbabe70b1313c",
       "sizeBytes": 5875,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d53d7488-f483-4479-9790-5a77cbd7cc0e",
+      "title": "MIT 18.065 官方 srt 字幕源获取与本地课程编号映射（2026-12-12 字幕重译取证）",
+      "description": "MIT 18.065 Spring 2018（Strang, OCW）官方人工 srt 字幕的获取路径与两个坑（OCW 索引页 HTML 无 srt 链接、需按视频 id 抓 YouTube timedtext）、同源判定法（条数 + 末条结束时间差）、用户本地 Lec42–58 ↔ 官方 Lecture 6–22 的恒等映射（本地 X.X = 官方讲次 + 1），以及 17 讲 11575 条重译落地结果与英文在前的中英术语格式约定。",
+      "status": "active",
+      "filename": "mit-18-065-srt-2026-12-12-d53d7488.md",
+      "relativePath": "documents/active/mit-18-065-srt-2026-12-12-d53d7488.md",
+      "sourcePaths": [
+        "Desktop/课程文件/Linear-Algebra-and-Learning-from-Data/视频",
+        "linalg/official",
+        "linalg/L42/zh.par.srt"
+      ],
+      "sessionIds": [
+        "dbe30b70-1f18-4ba5-ab77-7bf826b1ec0f"
+      ],
+      "createdAt": "2026-12-12T11:55:27.960Z",
+      "updatedAt": "2026-12-12T11:55:27.960Z",
+      "lastAccessedAt": "2026-12-12T11:55:27.960Z",
+      "revision": 1,
+      "contentHash": "36d06fac295ed668ed596fa9c827d115643b3026b68ab826b8e4f4ad63e24965",
+      "sizeBytes": 4570,
       "memoryBodyIds": []
     }
   ]

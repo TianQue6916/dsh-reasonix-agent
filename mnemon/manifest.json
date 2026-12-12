@@ -2,7 +2,7 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-12T11:42:20.733Z",
+  "exportedAt": "2026-12-12T12:44:00.183Z",
   "source": {
     "plugin": "dsh-mnemon",
     "pluginVersion": "0.5.34"
@@ -21,9 +21,9 @@
     },
     {
       "component": "documents",
-      "files": 582,
-      "bytes": 4711794,
-      "items": 581
+      "files": 583,
+      "bytes": 4717704,
+      "items": 582
     },
     {
       "component": "memory-spaces",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-12T11:42:20.733Z",
+    "pushedAt": "2026-12-12T12:44:00.183Z",
     "machine": {
       "id": "12436911-9001-44ad-a259-047c9ba7c8eb",
       "label": "TianQue",
